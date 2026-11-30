@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+enum Marks {
+    LOW = 10,
+    MEDIUM = 20,
+    HIGH = 30
+};
+
+int main() {
+    enum Marks m;
+
+    m = HIGH;
+
+    printf("Enum value = %d\n", m);
+
+    m = LOW;
+
+    printf("Enum value = %d\n", m);
+
+    return 0;
+}
