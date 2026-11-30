@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <string.h>
+#include <ctype.h>
+
+int main() {
+    char str[200];
+
+    printf("Enter a sentence: ");
+    fgets(str, sizeof(str), stdin);
+
+    int i = 0;
+
+    while (str[i] != '\0' && str[i] != '\n') {
+        str[i] = tolower((unsigned char)str[i]);
+        i++;
+    }
+
+    if (i > 0) {
+        str[0] = toupper((unsigned char)str[0]);
+    }
+
+    printf("Sentence case: %s", str);
+
+    return 0;
+}
