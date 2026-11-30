@@ -1,0 +1,64 @@
+Q101
+#include <stdio.h>
+
+int main() {
+    int a[100], n, target;
+    int first = -1, last = -1;
+
+    printf("Enter size: ");
+    scanf("%d", &n);
+
+    printf("Enter sorted array: ");
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &a[i]);
+    }
+
+    printf("Enter target: ");
+    scanf("%d", &target);
+
+    for (int i = 0; i < n; i++) {
+        if (a[i] == target) {
+            if (first == -1)
+                first = i;
+
+            last = i;
+        }
+    }
+
+    if (first == -1)
+        printf("-1 -1");
+    else
+        printf("First index = %d\nLast index = %d",
+               first, last);
+
+    return 0;
+}
+
+Q102
+#include <stdio.h>
+
+int main() {
+    int a[100], n, x, index = -1;
+
+    printf("Enter size: ");
+    scanf("%d", &n);
+
+    printf("Enter sorted array: ");
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &a[i]);
+    }
+
+    printf("Enter x: ");
+    scanf("%d", &x);
+
+    for (int i = 0; i < n; i++) {
+        if (a[i] >= x) {
+            index = i;
+            break;
+        }
+    }
+
+    printf("%d", index);
+
+    return 0;
+}
